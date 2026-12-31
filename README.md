@@ -32,22 +32,29 @@
 
 ---
 
-## 🚀 Languages & Frameworks
+## 🚀 Languages, Frameworks & Tools
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages icons" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages" />
   </a>
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-18181B?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Slint-18181B?style=flat-square&logo=rust&logoColor=C8BE25" alt="Slint" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,git,github&theme=dark&perline=5" alt="IDEs and Tools" />
+  </a>
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-24292F?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" height="48" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Slint-24292F?style=for-the-badge&logo=rust&logoColor=C8BE25" height="48" alt="Slint" />
 </p>
 
 ---
 
 ## 📊 Language Usage & Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ganithpasindu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganithpasindu&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
