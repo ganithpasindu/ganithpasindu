@@ -50,12 +50,4 @@
   <img src="https://img.shields.io/badge/Jetpack%20Compose-18181B?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Slint-18181B?style=for-the-badge&logo=rust&logoColor=C8BE25" alt="Slint" />
 </p>
-
 ---
-
-## 📊 Language Usage & Stats
-
-<p align="center">
-  <img src="./assets/top-langs.svg" alt="Most Used Languages" />
-  <img src="./assets/github-stats.svg" alt="GitHub Stats" />
-</p>
