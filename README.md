@@ -56,6 +56,6 @@
 ## 📊 Language Usage & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganithpasindu&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=ganithpasindu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="./assets/top-langs.svg" alt="Most Used Languages" />
+  <img src="./assets/github-stats.svg" alt="GitHub Stats" />
 </p>
