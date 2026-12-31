@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C8BE25&center=true&vCenter=true&width=520&lines=Software+Engineer+%40bld.ai;Systems+%26+Mobile+Developer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C8BE25&center=true&vCenter=true&width=520&lines=Software+Engineer;Systems+%26+Mobile+Developer" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,7 +16,7 @@
   <tr>
     <td width="65%" valign="top">
       <p>
-        I'm <strong>Ahmed Ganith Pasindu</strong>, a Software Engineer at <strong>@bld.ai</strong> focused on building fast, reliable software across systems, desktop UI, mobile, and the web.
+        I'm <strong>Ganith Pasindu</strong>, a Software Engineer at focused on building fast, reliable software across systems, desktop UI, mobile, and the web.
       </p>
       <ul>
         <li>🌐 <strong>Portfolio:</strong> <a href="https://ganithpasindu.github.io/">ganithpasindu.github.io ↗</a></li>
