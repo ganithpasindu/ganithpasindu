@@ -19,7 +19,7 @@
         I'm <strong>Ganith Pasindu</strong>, a Software Engineer at focused on building fast, reliable software across systems, desktop UI, mobile, and the web.
       </p>
       <ul>
-        <li>🌐 <strong>Portfolio:</strong> <a href="https://ganithpasindu.github.io/">ganithpasindu.github.io ↗</a></li>
+        <li>🌐 <strong>web:</strong> <a href="https://ganithpasindu.github.io/">ganithpasindu.github.io ↗</a></li>
         <li>⚡ <strong>Focus:</strong> Native performance, modern UI architecture, and clean engineering.</li>
         <li>📫 <strong>GitHub:</strong> <a href="https://github.com/ganithpasindu">@ganithpasindu</a></li>
       </ul>
