@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi, I'm Ahmed Ganith Pasindu <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" />
+  Hi, I'm Ganith Pasindu <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" />
 </h1>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,slint,jetpack,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages icons" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages icons" />
   </a>
 </p>
 
