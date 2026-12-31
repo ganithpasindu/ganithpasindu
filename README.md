@@ -36,7 +36,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages icons" />
+    <img src="https://skillicons.dev/icons?i=html,css,slint,jetpack,js,kotlin,rust,cpp,c&theme=dark&perline=7" alt="Languages icons" />
   </a>
 </p>
 
